@@ -1,0 +1,151 @@
+date,type_chambre,chambres_disponibles
+2026-12-07,Standard,6
+2026-12-07,Confort,3
+2026-12-07,Suite Junior,2
+2026-12-07,Suite Familiale,1
+2026-12-07,Vue Mer Deluxe,2
+2026-12-08,Standard,6
+2026-12-08,Confort,3
+2026-12-08,Suite Junior,2
+2026-12-08,Suite Familiale,1
+2026-12-08,Vue Mer Deluxe,1
+2026-12-09,Standard,5
+2026-12-09,Confort,3
+2026-12-09,Suite Junior,1
+2026-12-09,Suite Familiale,1
+2026-12-09,Vue Mer Deluxe,1
+2026-12-10,Standard,5
+2026-12-10,Confort,2
+2026-12-10,Suite Junior,1
+2026-12-10,Suite Familiale,0
+2026-12-10,Vue Mer Deluxe,1
+2026-12-11,Standard,4
+2026-12-11,Confort,2
+2026-12-11,Suite Junior,1
+2026-12-11,Suite Familiale,0
+2026-12-11,Vue Mer Deluxe,0
+2026-12-12,Standard,4
+2026-12-12,Confort,2
+2026-12-12,Suite Junior,0
+2026-12-12,Suite Familiale,0
+2026-12-12,Vue Mer Deluxe,0
+2026-12-13,Standard,3
+2026-12-13,Confort,1
+2026-12-13,Suite Junior,0
+2026-12-13,Suite Familiale,0
+2026-12-13,Vue Mer Deluxe,1
+2026-12-14,Standard,3
+2026-12-14,Confort,1
+2026-12-14,Suite Junior,0
+2026-12-14,Suite Familiale,1
+2026-12-14,Vue Mer Deluxe,1
+2026-12-15,Standard,2
+2026-12-15,Confort,1
+2026-12-15,Suite Junior,0
+2026-12-15,Suite Familiale,1
+2026-12-15,Vue Mer Deluxe,2
+2026-12-16,Standard,2
+2026-12-16,Confort,0
+2026-12-16,Suite Junior,0
+2026-12-16,Suite Familiale,1
+2026-12-16,Vue Mer Deluxe,2
+2026-12-17,Standard,2
+2026-12-17,Confort,0
+2026-12-17,Suite Junior,1
+2026-12-17,Suite Familiale,0
+2026-12-17,Vue Mer Deluxe,1
+2026-12-18,Standard,1
+2026-12-18,Confort,0
+2026-12-18,Suite Junior,1
+2026-12-18,Suite Familiale,0
+2026-12-18,Vue Mer Deluxe,1
+2026-12-19,Standard,1
+2026-12-19,Confort,0
+2026-12-19,Suite Junior,2
+2026-12-19,Suite Familiale,0
+2026-12-19,Vue Mer Deluxe,0
+2026-12-20,Standard,0
+2026-12-20,Confort,1
+2026-12-20,Suite Junior,2
+2026-12-20,Suite Familiale,0
+2026-12-20,Vue Mer Deluxe,0
+2026-12-21,Standard,0
+2026-12-21,Confort,1
+2026-12-21,Suite Junior,2
+2026-12-21,Suite Familiale,1
+2026-12-21,Vue Mer Deluxe,0
+2026-12-22,Standard,0
+2026-12-22,Confort,2
+2026-12-22,Suite Junior,1
+2026-12-22,Suite Familiale,1
+2026-12-22,Vue Mer Deluxe,1
+2026-12-23,Standard,1
+2026-12-23,Confort,2
+2026-12-23,Suite Junior,1
+2026-12-23,Suite Familiale,1
+2026-12-23,Vue Mer Deluxe,1
+2026-12-24,Standard,2
+2026-12-24,Confort,2
+2026-12-24,Suite Junior,0
+2026-12-24,Suite Familiale,0
+2026-12-24,Vue Mer Deluxe,2
+2026-12-25,Standard,3
+2026-12-25,Confort,3
+2026-12-25,Suite Junior,0
+2026-12-25,Suite Familiale,0
+2026-12-25,Vue Mer Deluxe,2
+2026-12-26,Standard,4
+2026-12-26,Confort,3
+2026-12-26,Suite Junior,0
+2026-12-26,Suite Familiale,0
+2026-12-26,Vue Mer Deluxe,1
+2026-12-27,Standard,5
+2026-12-27,Confort,3
+2026-12-27,Suite Junior,1
+2026-12-27,Suite Familiale,0
+2026-12-27,Vue Mer Deluxe,1
+2026-12-28,Standard,6
+2026-12-28,Confort,2
+2026-12-28,Suite Junior,1
+2026-12-28,Suite Familiale,1
+2026-12-28,Vue Mer Deluxe,0
+2026-12-29,Standard,6
+2026-12-29,Confort,2
+2026-12-29,Suite Junior,2
+2026-12-29,Suite Familiale,1
+2026-12-29,Vue Mer Deluxe,0
+2026-12-30,Standard,6
+2026-12-30,Confort,1
+2026-12-30,Suite Junior,2
+2026-12-30,Suite Familiale,1
+2026-12-30,Vue Mer Deluxe,0
+2026-12-31,Standard,5
+2026-12-31,Confort,1
+2026-12-31,Suite Junior,2
+2026-12-31,Suite Familiale,0
+2026-12-31,Vue Mer Deluxe,1
+2027-01-01,Standard,4
+2027-01-01,Confort,0
+2027-01-01,Suite Junior,1
+2027-01-01,Suite Familiale,0
+2027-01-01,Vue Mer Deluxe,1
+2027-01-02,Standard,3
+2027-01-02,Confort,0
+2027-01-02,Suite Junior,1
+2027-01-02,Suite Familiale,0
+2027-01-02,Vue Mer Deluxe,2
+2027-01-03,Standard,2
+2027-01-03,Confort,1
+2027-01-03,Suite Junior,0
+2027-01-03,Suite Familiale,0
+2027-01-03,Vue Mer Deluxe,2
+2027-01-04,Standard,2
+2027-01-04,Confort,2
+2027-01-04,Suite Junior,0
+2027-01-04,Suite Familiale,1
+2027-01-04,Vue Mer Deluxe,1
+2027-01-05,Standard,2
+2027-01-05,Confort,3
+2027-01-05,Suite Junior,0
+2027-01-05,Suite Familiale,1
+2027-01-05,Vue Mer Deluxe,1
